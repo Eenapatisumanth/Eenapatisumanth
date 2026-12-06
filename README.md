@@ -9,7 +9,9 @@ I build **machine learning systems** and the **backend infrastructure** that run
 
 ---
 
-### ⭐ Flagship project: [STUDIQ](https://github.com/Eenapatisumanth/studiq)
+### ⭐ Flagship project: STUDIQ
+
+> 🔒 **The repository is private while the app is in testing.** A demo and code walkthrough are available on request.
 
 **An offline AI study companion for iPhone.** Students import their own notes, textbooks, slides, scans and lecture recordings; STUDIQ organises them into modules and topics, answers questions from the notes with cited sources, generates graded practice questions and mock exams, and plans every day until the exam. **All AI runs on the device.**
 
