@@ -4,11 +4,24 @@ I build **machine learning systems** and the **backend infrastructure** that run
 
 - 🧠 **ML / AI:** transformers from scratch, LoRA fine-tuning, RAG, classical ML with MLOps
 - ⚙️ **Backend:** REST APIs, distributed job queues, storage engines
-- 🧪 Every project ships with tests, CI, Docker and measured results
+- 📱 **iOS:** SwiftUI apps with fully on-device AI
+- 🧪 ML and backend projects ship with tests, CI and measured results
 
 ---
 
-### 🚀 Featured projects
+### ⭐ Flagship project: [STUDIQ](https://github.com/Eenapatisumanth/studiq)
+
+**An offline AI study companion for iPhone.** Students import their own notes, textbooks, slides, scans and lecture recordings; STUDIQ organises them into modules and topics, answers questions from the notes with cited sources, generates graded practice questions and mock exams, and plans every day until the exam. **All AI runs on the device.**
+
+- 🧠 On-device LLMs: Apple Foundation Models with an **MLX Swift** (Qwen) fallback, **WhisperKit** transcription, Vision OCR
+- 🔎 Hybrid RAG over your notes: BM25 + on-device embeddings, with citations to the exact PDF passage
+- 📅 Exam-aware timetable, spaced repetition and grounded question generation, in English, Telugu and Hindi
+
+`Swift 6` `SwiftUI` `SwiftData` `MLX` `WhisperKit` `Vision` `PDFKit`
+
+---
+
+### 🚀 More projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -29,6 +42,8 @@ I build **machine learning systems** and the **backend infrastructure** that run
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0A84FF?style=flat&logo=swift&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
